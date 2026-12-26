@@ -1,0 +1,19 @@
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+# Secrets
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.coverage
+coverage.xml
+htmlcov/

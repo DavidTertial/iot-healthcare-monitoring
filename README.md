@@ -1,4 +1,4 @@
-# [Project Name]
+# IoT Healthcare Monitoring System
 
 > **Course:** SWE4403/CS4015 — Software Architecture & Design Patterns  
 > **Term:** Winter 2026  
@@ -35,26 +35,31 @@ This project involves building an IoT-based healthcare monitoring system that co
 
 ```bash
 # Clone the repository
-git clone https://github.com/UNB-SWE4403/wi26-prj01-team-09.git
-cd wi26-prj01-team-09
+git clone https://github.com/DavidTertial/iot-healthcare-monitoring.git
+cd iot-healthcare-monitoring
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Run the application
-1. Navigate to the src folder
-2. run python -m frontend.app
-
-Readings are generated automatically generated, and alerts are displayed whenever an abnormal reading is detected.
-
-
+cd src
+python -m frontend.app
 ```
+
+Readings are generated automatically, and alerts are displayed whenever an abnormal reading is detected.
 
 ### Running Tests
 
 ```bash
 pytest tests/unit/ --cov=src
 ```
+
+---
+
+## Screenshots
+
+<!-- TODO: add a screenshot of the dashboard / alert view -->
+![Dashboard](docs/screenshot.png)
 
 ---
 
